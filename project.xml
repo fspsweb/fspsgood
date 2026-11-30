@@ -1093,6 +1093,14 @@
           <ImageAlt>復興愛閱蝴蝶節</ImageAlt>
           <SubItems />
         </ContentItem>
+        <ContentItem>
+          <Title>關我鳥事</Title>
+          <Url>https://sites.google.com/fsps.ntpc.edu.tw/fspsbirds/%E9%A6%96%E9%A0%81</Url>
+          <NewWindow>true</NewWindow>
+          <ImageUrl>images/24.png</ImageUrl>
+          <ImageAlt>校園鳥類介紹</ImageAlt>
+          <SubItems />
+        </ContentItem>
       </Items>
       <Location>Top</Location>
       <IsFullWidthRow>true</IsFullWidthRow>
