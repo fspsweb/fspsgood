@@ -762,10 +762,10 @@
       <TitleImageUrl />
       <TitleImageAlt />
       <IsLinkListHorizontal>false</IsLinkListHorizontal>
-      <IsLinkListCentered>false</IsLinkListCentered>
+      <IsLinkListCentered>true</IsLinkListCentered>
       <Items>
         <ContentItem>
-          <Title>本校榮獲「新北市114學年度學校數位轉型獎勵計畫－教育創新辦學獎</Title>
+          <Title>賀！本校參加 新北市115學年度學生美術比賽(南區) 成績優異</Title>
           <Url>#</Url>
           <NewWindow>false</NewWindow>
           <ImageUrl />
@@ -773,7 +773,7 @@
           <SubItems />
         </ContentItem>
         <ContentItem>
-          <Title>本校參加 2026少年青少年桌球菁英賽 成績優異</Title>
+          <Title>賀！本校參加 115雙和分區六年級田徑交流賽暨中小學班際大隊接力比賽 成績優異</Title>
           <Url>#</Url>
           <NewWindow>false</NewWindow>
           <ImageUrl />
@@ -781,7 +781,7 @@
           <SubItems />
         </ContentItem>
         <ContentItem>
-          <Title>本校參加 新北市115年各級學校國際多元文化語文競賽 成績優異</Title>
+          <Title>賀！本校合唱團參加 新北市115學年度學生音樂比賽 成績優異</Title>
           <Url>#</Url>
           <NewWindow>false</NewWindow>
           <ImageUrl />
@@ -1099,6 +1099,14 @@
           <NewWindow>true</NewWindow>
           <ImageUrl>images/24.png</ImageUrl>
           <ImageAlt>校園鳥類介紹</ImageAlt>
+          <SubItems />
+        </ContentItem>
+        <ContentItem>
+          <Title>特教宣導</Title>
+          <Url>https://sites.google.com/fsps.ntpc.edu.tw/special2026/%E9%A6%96%E9%A0%81</Url>
+          <NewWindow>true</NewWindow>
+          <ImageUrl>images/25.png</ImageUrl>
+          <ImageAlt>特教宣導</ImageAlt>
           <SubItems />
         </ContentItem>
       </Items>
