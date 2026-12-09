@@ -1109,6 +1109,14 @@
           <ImageAlt>特教宣導</ImageAlt>
           <SubItems />
         </ContentItem>
+        <ContentItem>
+          <Title>語文競賽專區</Title>
+          <Url>https://drive.google.com/drive/folders/182e-bhhZVwh7xpgDYRbguWoi3U2csFux</Url>
+          <NewWindow>true</NewWindow>
+          <ImageUrl>images/26.png</ImageUrl>
+          <ImageAlt>語文競賽專區資料</ImageAlt>
+          <SubItems />
+        </ContentItem>
       </Items>
       <Location>Top</Location>
       <IsFullWidthRow>true</IsFullWidthRow>
